@@ -49,12 +49,12 @@
     "url": "git+https://github.com/43081j/tangleflow.git"
   },
   "devDependencies": {
-    "@types/node": "^26.6.3",
-    "@vitest/coverage-v8": "^5.0.2",
-    "json-schema-to-typescript": "^16.0.0",
-    "oxfmt": "^0.71.0",
-    "oxlint": "^1.86.0",
-    "typescript": "^7.0.2",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "json-schema-to-typescript": "^17.0.2",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "typescript": "^7.1.2",
     "vitest": "^5.0.2"
   },
   "dependencies": {
